@@ -3,52 +3,120 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Sobre Mi - John Calderon</title>
+    <title>Portafolio - John Calderon</title>
     <link rel="stylesheet" href="styles.css">
-    </head>
+</head>
 <body>
     <header>
         <nav>
             <ul>
-                <li><a class="a-encabezado activo" href="sobre_mi.html">Sobre mi</a></li>
-                <li><a class="a-encabezado" href="skills.html">Skills</a></li>
-                <li><a class="a-encabezado" href="repositorios.html">Repositorios</a></li>
+                <li><a class="a-encabezado activo" href="#sobre-mi">Sobre mí</a></li>
+                <li><a class="a-encabezado" href="#skills">Skills</a></li>
+                <li><a class="a-encabezado" href="#repositorios">Repositorios</a></li>
                 <li><a class="a-encabezado" href="proyectos.html">Proyectos</a></li>
                 <li><a class="a-encabezado" href="colage.html">Colage</a></li>
-                <li><a class="a-encabezado" href="contacto.html">Contacto</a></li>
+                <li><a class="a-encabezado" href="#contacto">Contacto</a></li>
             </ul>
         </nav>
     </header>
+
     <main>
+
         <section id="sobre-mi">
             <div id="sobre-mi-texto">
                 <h1>John Faver Calderón Barragán</h1>
-                <p>QA Engineer<br>Java Backend Junior</p>
-                <p>Lider tecnico y Administrativo</p>
+                <p>QA Engineer &nbsp;|&nbsp; Java Backend Junior</p>
+                <p>Consultor de Soluciones Tecnológicas</p>
                 <a href="Hoja de vida John Calderon QA.pdf" target="_blank">
-                <button>Descarga CV</button>
+                    <button>Descargar CV</button>
                 </a>
             </div>
-            <div>
-                <img id="img-personal"
-                    src="img-personal.jpeg"
+            <div id="sobre-mi-imagen">
+                <img id="img-personal" src="img-personal.jpeg" alt="Foto de John Calderon">
             </div>
         </section>
+
         <div id="descripcion">
-            <p>Profesional con más de dos años de experiencia apoyando procesos administrativos,
-comerciales y tecnológicos dentro de organizaciones. He participado en la
-implementación de soluciones digitales, optimización de procesos operativos y apoyo
-en la gestión de clientes y propuestas comerciales.
-Actualmente en formación en desarrollo de software, Finalice un Bootcam como QA
-Testing, con conocimientos en Python, Jira y Postman. Me destaco por la capacidad de
-analizar problemas, proponer soluciones tecnológicas y facilitar la comunicación entre
-áreas técnicas y comerciales.</p>
+            <p>
+                Bienvenido a mi portafolio. Aquí reúno mi recorrido profesional, proyectos académicos
+                y habilidades técnicas en formación. Actualmente curso Técnico en Programación de
+                Software e IA en Campuslands, donde aplico conceptos de desarrollo modular en Python,
+                control de versiones con Git y pruebas de calidad. Mi enfoque combina experiencia
+                operativa y analítica con las bases sólidas del desarrollo de software.
+            </p>
         </div>
-    </main>
-    <footer>
-        <section>
-            
+
+        <section id="formacion">
+            <h2>Formación</h2>
+            <br>
+            <article>
+                <h3>Técnico en Programación de Software e IA</h3>
+                <h4>Campuslands, Floridablanca — En formación</h4>
+                <p>Aprendizaje de Python, modularidad, Git/GitHub, bases de datos y fundamentos de QA aplicados al desarrollo de software.</p>
+            </article>
+            <br>
+            <article>
+                <h3>QA Engineer</h3>
+                <h4>Tripleteen — 2026</h4>
+                <p>Bootcamp enfocado en pruebas manuales, reporte de bugs, Jira y Postman.</p>
+            </article>
         </section>
+
+        <section id="skills">
+            <h2>Skills</h2>
+            <br>
+            <div id="skills-grid">
+                <div class="skill-item">Python</div>
+                <div class="skill-item">Git / GitHub</div>
+                <div class="skill-item">Jira</div>
+                <div class="skill-item">Postman</div>
+                <div class="skill-item">Pruebas Manuales</div>
+                <div class="skill-item">QA Testing</div>
+                <div class="skill-item">Reportes de Bugs</div>
+                <div class="skill-item">HTML / CSS</div>
+            </div>
+        </section>
+
+        <section id="repositorios">
+            <h2>Repositorios</h2>
+            <br>
+            <p>Proyectos de práctica desarrollados durante mi formación técnica.</p>
+            <br>
+            <div id="repos-grid">
+                <div class="repo-card">
+                    <h3>Sistema de Inventario</h3>
+                    <p>Aplicación de consola en Python con CRUD modular y almacenamiento JSON.</p>
+                    <a href="https://github.com" target="_blank">Ver en GitHub</a>
+                </div>
+                <div class="repo-card">
+                    <h3>Sistema de Préstamo de Herramientas</h3>
+                    <p>Gestión de herramientas con roles, sesiones y registro por JSON.</p>
+                    <a href="https://github.com" target="_blank">Ver en GitHub</a>
+                </div>
+                <div class="repo-card">
+                    <h3>AromaCampus</h3>
+                    <p>Ejercicio de café con flujo Git: ramas, merges y Pull Requests.</p>
+                    <a href="https://github.com" target="_blank">Ver en GitHub</a>
+                </div>
+            </div>
+        </section>
+
+        <section id="contacto">
+            <h2>Contacto</h2>
+            <br>
+            <div id="contacto-info">
+                <p>📞 3178946419</p>
+                <p>🐙 <a href="https://github.com" target="_blank">GitHub</a></p>
+                <p>🌐 <a href="#" target="_blank">Portafolio</a></p>
+                <p>🇨🇴 Giron-Santander, Colombia</p>
+            </div>
+        </section>
+
+    </main>
+
+    <footer>
+        <p>@ 2025 John Faver Calderón Barragán — Portafolio Personal</p>
     </footer>
+
 </body>
 </html>
