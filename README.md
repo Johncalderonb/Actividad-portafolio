@@ -2,8 +2,11 @@
 
 > Portafolio web personal que reúne mi recorrido profesional, proyectos académicos y habilidades técnicas desarrolladas durante mi formación como Técnico en Programación de Software e IA en Campuslands.
 
+---
+
 ## 📁 Estructura del Proyecto
 
+```
 portafolio/
 │
 ├── index.html          # Landing page principal (todas las secciones)
@@ -17,13 +20,16 @@ portafolio/
 ├── img-colage/         # Carpeta con imágenes del colage
 │
 └── Hoja_de_vida_John_Calderon_QA.pdf   # CV descargable
+```
 
+---
 
 ## 📌 Secciones del Portafolio
 
 El `index.html` funciona como **landing page única** con navegación por anclas:
 
 | Sección | Descripción |
+|---|---|
 | `#sobre-mi` | Presentación, título profesional y descarga de CV |
 | `#descripcion` | Resumen del portafolio y enfoque profesional |
 | `#formacion` | Estudios técnicos y bootcamps realizados |
@@ -33,25 +39,17 @@ El `index.html` funciona como **landing page única** con navegación por anclas
 
 Las páginas `colage.html` y `proyectos.html` son páginas **independientes** enlazadas desde el nav.
 
----
-
-## 🛠️ Tecnologías Usadas
-
-- **HTML5** — Estructura semántica con secciones, artículos y navegación
-- **CSS3** — Flexbox, Grid, variables de color, transiciones y media queries
-- **Google Fonts** — Tipografía Indie Flower
-- **Git / GitHub** — Control de versiones del proyecto
-
----
 
 ## 📱 Responsive Design
 
 El portafolio está adaptado para tres breakpoints:
 
 | Dispositivo | Breakpoint |
+|---|---|
 | Desktop | Mayor a 768px |
 | Tablet | Hasta 768px |
 | Móvil | Hasta 480px |
+
 
 ## 📂 Repositorios del Portafolio
 
