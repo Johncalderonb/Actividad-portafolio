@@ -191,8 +191,22 @@ button:hover {
     border: 1px solid #89b4fa;
     color: #89b4fa;
     padding: 8px 18px;
-    border-radius: 20px;
     font-size: 14px;
+    display: inline-block;
+    padding: 10px 18px;
+    margin: 8px;
+    border-radius: 25px;
+    color: #dbe8ff;
+    background: transparent;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.skill-item:hover{
+    background: #4f8cff;
+    color: white;
+    transform: scale(1.08);
+    box-shadow: 0 0 12px rgba(79, 140, 255, 0.6);
 }
 
 #repos-grid {
